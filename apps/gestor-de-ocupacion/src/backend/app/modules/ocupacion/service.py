@@ -160,6 +160,31 @@ async def listar_reservas(
     return {"items": items, "total": total, "limit": limit, "offset": offset}
 
 
+async def listar_huespedes_alojados(session: AsyncSession, limit: int, offset: int) -> dict:
+    filtros = _esta_esta_noche()
+    total = await session.scalar(
+        select(func.count()).select_from(Reserva).where(*filtros)
+    ) or 0
+    filas = (await session.execute(
+        select(Reserva, Hotel.nombre, Habitacion.numero)
+        .join(Hotel, Reserva.hotel_id == Hotel.id)
+        .outerjoin(Habitacion, Reserva.habitacion_id == Habitacion.id)
+        .where(*filtros)
+        .order_by(Hotel.id, Reserva.id)
+        .limit(limit)
+        .offset(offset)
+    )).all()
+    items = [{
+        "id": reserva.id,
+        "huesped": reserva.huesped,
+        "hotel": hotel,
+        "habitacion": numero or "Pendiente de asignación",
+        "entrada": reserva.fecha.isoformat(),
+        "salida": reserva.salida.isoformat(),
+    } for reserva, hotel, numero in filas]
+    return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+
 async def _validar_habitacion_y_disponibilidad(
     session: AsyncSession,
     hotel_id: int,

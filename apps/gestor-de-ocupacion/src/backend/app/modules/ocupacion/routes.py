@@ -14,6 +14,7 @@ from app.schemas.ocupacion import (
     ReservaCrearIn,
     ReservaEditarIn,
     ReservaCancelarIn,
+    HuespedAlojadoOut,
 )
 from app.wai.perfilado import Usuario, requiere
 
@@ -77,6 +78,16 @@ async def reservas(
     session: AsyncSession = Depends(get_app_session),
 ):
     return await service.listar_reservas(session, hotel_id, periodo, limit, offset)
+
+
+@router.get("/huespedes", response_model=Pagina[HuespedAlojadoOut])
+async def huespedes_alojados(
+    limit: int = Query(20, ge=1, le=100),
+    offset: int = Query(0, ge=0),
+    _usuario: Usuario = Depends(requiere("CAP-1", "ver")),
+    session: AsyncSession = Depends(get_app_session),
+):
+    return await service.listar_huespedes_alojados(session, limit, offset)
 
 
 @router.post(

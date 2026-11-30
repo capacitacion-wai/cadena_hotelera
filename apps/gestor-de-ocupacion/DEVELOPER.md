@@ -21,6 +21,7 @@ El módulo de perfilado se instala y actualiza con `assets/modulos.py`; sus arch
 - `GET /api/hoteles/{hotel_id}`: resumen de un hotel.
 - `GET /api/hoteles/{hotel_id}/habitaciones`: habitaciones paginadas.
 - `GET /api/hoteles/{hotel_id}/reservas?periodo=actuales|futuras|pasadas|canceladas|todas`: reservas paginadas; las canceladas incluyen su motivo y auditoría.
+- `GET /api/huespedes`: huéspedes con estancias confirmadas activas hoy en toda la cadena, paginados y acompañados de hotel, habitación y fechas.
 - `POST /api/hoteles/{hotel_id}/reservas`: Dirección, Recepción o Administrador crean una reserva confirmada tras validar habitación y disponibilidad para cada noche.
 - `PATCH /api/reservas/{reserva_id}`: esos perfiles cambian entrada, salida o habitación tras repetir la comprobación y excluir la reserva editada.
 - `POST /api/reservas/{reserva_id}/cancelar`: esos perfiles cancelan con motivo; conserva la reserva y toma el autor de la identidad autenticada.

@@ -38,6 +38,14 @@
       ]
     },
     {
+      "id": "P-7",
+      "nombre": "Huéspedes alojados",
+      "ruta": "/huespedes",
+      "sirve_a": [
+        "CAP-1"
+      ]
+    },
+    {
       "id": "P-4",
       "nombre": "Personas con acceso",
       "ruta": "/perfilado/usuarios",
@@ -108,14 +116,14 @@
       "origen": "persona"
     }
   ],
-  "sello": "sha256:630539409ec159faeff22c2f",
+  "sello": "sha256:63ae230991cd6f71f5461c3c",
   "aprobada": {
     "por": "admin@wai.com",
-    "cuando": "2026-11-27T11:15:49+00:00",
+    "cuando": "2026-11-30T20:07:48+00:00",
     "via": "panel",
     "cita": "",
-    "sello": "sha256:630539409ec159faeff22c2f",
-    "firma": "hmac-sha256:43543ecbd8ebf0f748032ab217e6609920d6bfc3d75253baa1ab23cd641b4461",
-    "contenido_blob": "006525bc37c14fb8708729e10c65167994186692"
+    "sello": "sha256:63ae230991cd6f71f5461c3c",
+    "firma": "hmac-sha256:81d20fefde85e1312613cf42ca9ba579db631afaa6812605d07c40d04c70f735",
+    "contenido_blob": "bd5f7d3ed83018c860459404ffddf8692f02a8da"
   }
 }

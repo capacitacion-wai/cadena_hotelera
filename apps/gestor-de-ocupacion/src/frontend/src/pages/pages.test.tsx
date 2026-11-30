@@ -11,12 +11,13 @@ import theme from '../theme/theme'
 import OcupacionPage from './OcupacionPage'
 import HotelPage from './HotelPage'
 import ReubicacionesPage from './ReubicacionesPage'
+import HuespedesPage from './HuespedesPage'
 import { gestorApi } from '../services/gestor'
 
 const mockPerfilado = vi.hoisted(() => ({ permisos: {} as Record<string, string[]>, roles: [] as string[] }))
 
 vi.mock('../services/gestor', () => ({ gestorApi: {
-  ocupacion: vi.fn(), hoteles: vi.fn(), hotel: vi.fn(), habitaciones: vi.fn(), reservas: vi.fn(), reubicaciones: vi.fn(),
+  ocupacion: vi.fn(), hoteles: vi.fn(), hotel: vi.fn(), habitaciones: vi.fn(), reservas: vi.fn(), huespedes: vi.fn(), reubicaciones: vi.fn(),
   crearReserva: vi.fn(), editarReserva: vi.fn(), cancelarReserva: vi.fn(),
   proponer: vi.fn(), aprobar: vi.fn(), cargarDatosEjemplo: vi.fn(),
 } }))
@@ -152,5 +153,23 @@ describe('pantallas de ocupación y reubicación', () => {
 
     await waitFor(() => expect(screen.getByText('Amparo Vidal')).toBeInTheDocument())
     expect(screen.getByRole('button', { name: 'Aprobar y mover huésped' })).toBeInTheDocument()
+  })
+
+  it('muestra los huéspedes alojados con su hotel, habitación y estancia', async () => {
+    vi.mocked(gestorApi.huespedes).mockResolvedValue({
+      items: [{
+        id: 10001, huesped: 'Amparo Vidal', hotel: 'Gran Hotel Centro',
+        habitacion: 'Pendiente de asignación', entrada: '2026-11-30', salida: '2026-12-01',
+      }],
+      total: 1, limit: 20, offset: 0,
+    })
+
+    renderWithApp(<HuespedesPage />)
+
+    expect(await screen.findByRole('heading', { name: 'Huéspedes alojados' })).toBeInTheDocument()
+    expect(screen.getByText('Amparo Vidal')).toBeInTheDocument()
+    expect(screen.getByText('Gran Hotel Centro')).toBeInTheDocument()
+    expect(screen.getByText('Pendiente de asignación')).toBeInTheDocument()
+    expect(screen.getByRole('columnheader', { name: 'Entrada' })).toBeInTheDocument()
   })
 })

@@ -78,6 +78,10 @@
         "para_que": "Consultar las reservas actuales, futuras, pasadas y canceladas; Dirección y Recepción también pueden crearlas, editar fechas o habitación y cancelarlas con motivo."
       },
       {
+        "nombre": "Huéspedes alojados",
+        "para_que": "Consultar en una sola lista los huéspedes con estancias confirmadas que están activas ahora en cualquiera de los hoteles, con hotel, habitación y fechas."
+      },
+      {
         "nombre": "Reubicaciones",
         "para_que": "Comparar alternativas, proponer movimientos y consultar su aprobación e historial."
       },
@@ -125,7 +129,7 @@
     {
       "id": "M-1",
       "nombre": "Ocupación hotelera",
-      "para_que": "Revisar habitaciones, reservas, disponibilidad y alertas de sobreventa, gestionar reservas y cargar los datos de ejemplo cuando la aplicación está vacía.",
+      "para_que": "Revisar habitaciones, reservas, disponibilidad, huéspedes alojados y alertas de sobreventa, gestionar reservas y cargar los datos de ejemplo cuando la aplicación está vacía.",
       "capacidades": [
         "CAP-1",
         "CAP-4",
@@ -133,7 +137,8 @@
       ],
       "pantallas": [
         "P-1",
-        "P-2"
+        "P-2",
+        "P-7"
       ],
       "tablas": [
         "hoteles",
@@ -459,6 +464,14 @@
       "pantalla": "P-2"
     },
     {
+      "metodo": "GET",
+      "ruta": "/api/huespedes",
+      "sirve_a": [
+        "CAP-1"
+      ],
+      "pantalla": "P-7"
+    },
+    {
       "metodo": "POST",
       "ruta": "/api/hoteles/{hotel_id}/reservas",
       "sirve_a": [
@@ -535,14 +548,14 @@
       "por_que": "El historial de cancelaciones debe seguir disponible para consulta y auditoría."
     }
   ],
-  "sello": "sha256:d3ce84111f724ad61a8584bd",
+  "sello": "sha256:f1cea832e4c3d60d81da79f6",
   "aprobada": {
     "por": "admin@wai.com",
-    "cuando": "2026-11-27T11:15:49+00:00",
+    "cuando": "2026-11-30T20:07:48+00:00",
     "via": "panel",
     "cita": "",
-    "sello": "sha256:d3ce84111f724ad61a8584bd",
-    "firma": "hmac-sha256:f4bee0d9c5b7e35ad9bfedb4188e69d2c7212473e2c2bd88363b28f6b170a40f",
-    "contenido_blob": "54420c85ea82ed5cb3bd92990436bd651c65b303"
+    "sello": "sha256:f1cea832e4c3d60d81da79f6",
+    "firma": "hmac-sha256:a019058e51750a9e2a18ef3f8b79fb849d7f7e0b258065fdece9e249de7b1004",
+    "contenido_blob": "b85f0302ef87f139c9fd9a1a4d73efa9c4112a87"
   }
 }

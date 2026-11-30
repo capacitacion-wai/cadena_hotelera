@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { AssignmentTurnedInOutlined, HotelOutlined, SwapHorizOutlined } from '@mui/icons-material'
+import { AssignmentTurnedInOutlined, HotelOutlined, PeopleAltOutlined, SwapHorizOutlined } from '@mui/icons-material'
 import Layout, { type LayoutNavItem } from './components/Layout'
 import { useAuth } from './auth/AuthContext'
 import LoginPage from './auth/LoginPage'
@@ -8,6 +8,7 @@ import { ProtectedRoute } from './auth/ProtectedRoute'
 import OcupacionPage from './pages/OcupacionPage'
 import HotelPage from './pages/HotelPage'
 import ReubicacionesPage from './pages/ReubicacionesPage'
+import HuespedesPage from './pages/HuespedesPage'
 import { rutasDelPerfilado, useEntradasDelPerfilado } from './wai/perfilado'
 
 function AplicacionProtegida() {
@@ -16,6 +17,7 @@ function AplicacionProtegida() {
   const perfilado = useEntradasDelPerfilado()
   const operaciones: LayoutNavItem[] = [
     { key: 'ocupacion', path: '/', label: t('nav.occupancy'), icon: <HotelOutlined /> },
+    { key: 'huespedes', path: '/huespedes', label: t('nav.guests'), icon: <PeopleAltOutlined /> },
     { key: 'reubicaciones', path: '/reubicaciones', label: t('nav.relocations'), icon: <SwapHorizOutlined /> },
   ]
   const acceso: LayoutNavItem[] = perfilado.map((item) => ({
@@ -36,6 +38,7 @@ function AplicacionProtegida() {
       <Routes>
         <Route path="/" element={<OcupacionPage />} />
         <Route path="/hoteles/:hotelId" element={<HotelPage />} />
+        <Route path="/huespedes" element={<HuespedesPage />} />
         <Route path="/reubicaciones" element={<ReubicacionesPage />} />
         {rutasDelPerfilado().map((route) => (
           <Route key={route.path} path={route.path} element={route.element} />

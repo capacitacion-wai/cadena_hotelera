@@ -3,7 +3,7 @@
   "lista": [
     {
       "id": "CAP-1",
-      "que": "Consultar la ocupación de esta noche, las habitaciones, las que están fuera de servicio y las reservas de cada hotel, con un aviso claro de sobreventa.",
+      "que": "Consultar la ocupación de esta noche, las habitaciones, las que están fuera de servicio y las reservas de cada hotel, ver los huéspedes alojados actualmente en toda la cadena y recibir un aviso claro de sobreventa.",
       "quien": "Dirección, Recepción y Consulta",
       "prioridad": "obligatoria",
       "de_lo_pedido": [],
@@ -107,14 +107,14 @@
   "fuera_de_alcance": [],
   "idioma_principal": "es",
   "otros_idiomas": [],
-  "sello": "sha256:7f931079f0b243f9ef7cd97e",
+  "sello": "sha256:8f7690ef608b70b0a219ead4",
   "aprobada": {
     "por": "admin@wai.com",
-    "cuando": "2026-11-27T12:27:20+00:00",
+    "cuando": "2026-11-30T20:07:48+00:00",
     "via": "panel",
     "cita": "",
-    "sello": "sha256:7f931079f0b243f9ef7cd97e",
-    "firma": "hmac-sha256:1f46b4a50a2c01eab3812b37512c70e40c6a2ffbaca43cd52e4afc97a8c347be",
-    "contenido_blob": "95ae4a5b1355f09229a83e13f7ec2616f0a77f66"
+    "sello": "sha256:8f7690ef608b70b0a219ead4",
+    "firma": "hmac-sha256:e34bcd57a870c2e531d4ece2b0b8663bbec72ecbca594311d419de4b3717d20e",
+    "contenido_blob": "e2818b55b95cdeb803a971601ce8b1faee7d7839"
   }
 }
