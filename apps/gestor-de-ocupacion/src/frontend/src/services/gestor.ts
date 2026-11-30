@@ -48,6 +48,15 @@ export interface Reserva {
   cancelada_en: string | null
 }
 
+export interface HuespedAlojado {
+  id: number
+  huesped: string
+  hotel: string
+  habitacion: string
+  entrada: string
+  salida: string
+}
+
 export type PeriodoReservas = 'actuales' | 'futuras' | 'pasadas' | 'canceladas'
 export type ReservaNueva = { huesped: string; habitacion_id: number; entrada: string; salida: string }
 export type ReservaCambio = { habitacion_id?: number; entrada?: string; salida?: string }
@@ -90,6 +99,8 @@ export const gestorApi = {
   habitaciones: (id: string, offset = 0, limit = 20) => apiClient.get<Pagina<Habitacion>>(`/api/hoteles/${id}/habitaciones?limit=${limit}&offset=${offset}`),
   reservas: (id: string, periodo: PeriodoReservas = 'actuales', offset = 0, limit = 20) =>
     apiClient.get<Pagina<Reserva>>(`/api/hoteles/${id}/reservas?periodo=${periodo}&limit=${limit}&offset=${offset}`),
+  huespedes: (offset = 0, limit = 20) =>
+    apiClient.get<Pagina<HuespedAlojado>>(`/api/huespedes?limit=${limit}&offset=${offset}`),
   crearReserva: (hotelId: string, payload: ReservaNueva) =>
     apiClient.post<Reserva>(`/api/hoteles/${hotelId}/reservas`, payload),
   editarReserva: (id: number, payload: ReservaCambio) =>

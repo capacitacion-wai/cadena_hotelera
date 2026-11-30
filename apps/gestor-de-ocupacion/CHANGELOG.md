@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0
+
+Guardada desde WAI tras pasar sus comprobaciones. 20 fichero(s) cambiado(s) desde la v0.4.1. Cambia lo que hace en: arquitectura, capacidades, diseno, pruebas.
+
 ## 0.4.1
 
 Guardada desde WAI tras pasar sus comprobaciones. 3 fichero(s) cambiado(s) desde la v0.4.0. Lo que hace no cambia.
@@ -9,6 +13,8 @@ Guardada desde WAI tras pasar sus comprobaciones. 3 fichero(s) cambiado(s) desde
 Guardada desde WAI tras pasar sus comprobaciones. 10 fichero(s) cambiado(s) desde la v0.3.0. Cambia lo que hace en: pruebas.
 
 ## Próxima versión
+
+Se añade una pantalla global de huéspedes alojados que reúne las estancias confirmadas activas de todos los hoteles, con hotel, habitación y fechas; no mezcla reservas futuras, pasadas ni canceladas.
 
 En cada hotel se pueden consultar las reservas actuales, futuras, pasadas y canceladas. Dirección, Recepción y Administrador pueden crear, editar y cancelar estancias con validación de disponibilidad, motivo y auditoría; Consulta conserva acceso de solo lectura. La ocupación se recalcula desde las reservas confirmadas de esta noche. En reubicaciones, la pantalla explica cuándo no hay huéspedes activos elegibles, evita propuestas duplicadas y muestra el motivo de los conflictos; las estancias vencidas siguen sin poder trasladarse.
 

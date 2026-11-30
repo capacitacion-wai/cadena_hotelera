@@ -22,7 +22,7 @@
   "capacidades": [
     {
       "id": "CAP-1",
-      "que": "Consultar la ocupación de esta noche, las habitaciones, las que están fuera de servicio y las reservas de cada hotel, con un aviso claro de sobreventa."
+      "que": "Consultar la ocupación de esta noche, las habitaciones, las que están fuera de servicio y las reservas de cada hotel, ver los huéspedes alojados actualmente en toda la cadena y recibir un aviso claro de sobreventa."
     },
     {
       "id": "CAP-2",

@@ -195,5 +195,37 @@
     "que": "Aclarar el estado vacío de huéspedes aptos para reubicación y mostrar el motivo recibido cuando una propuesta desactualizada produce un conflicto; actualizar la información tras el conflicto.",
     "por_que": "Las estancias vencidas deben seguir protegidas por el servidor, pero la pantalla tiene que explicar por qué ya no puede completarse la operación y evitar propuestas duplicadas.",
     "por": "agente"
+  },
+  {
+    "id": "huespedes-20261130-cap",
+    "cuando": "2026-11-30T19:55:47+00:00",
+    "fase": "capacidades",
+    "que": "Ampliar CAP-1 para consultar en una pantalla global a los huéspedes con una estancia confirmada activa ahora en cualquiera de los hoteles.",
+    "por_que": "La persona pidió una pantalla que permita ver quién está alojado actualmente.",
+    "por": "agente"
+  },
+  {
+    "id": "huespedes-20261130-diseno",
+    "cuando": "2026-11-30T19:55:47+00:00",
+    "fase": "diseno",
+    "que": "Añadir la pantalla Huéspedes alojados en /huespedes.",
+    "por_que": "Reúne en un solo lugar las estancias activas de toda la cadena.",
+    "por": "agente"
+  },
+  {
+    "id": "huespedes-20261130-arquitectura",
+    "cuando": "2026-11-30T19:55:47+00:00",
+    "fase": "arquitectura",
+    "que": "Añadir una lectura paginada de huéspedes con estancias confirmadas activas, bajo el permiso de consulta de CAP-1.",
+    "por_que": "La nueva pantalla necesita sus datos de hotel, habitación y fechas, sin incluir reservas que no estén activas.",
+    "por": "agente"
+  },
+  {
+    "id": "huespedes-20261130-pruebas",
+    "cuando": "2026-11-30T19:55:47+00:00",
+    "fase": "pruebas",
+    "que": "Añadir E-26 para comprobar en ordenador y móvil la lista global y que muestre solo estancias activas.",
+    "por_que": "Comprueba el nuevo recorrido y que las fechas mantienen el significado de huésped alojado ahora.",
+    "por": "agente"
   }
 ]

@@ -372,6 +372,22 @@
         "navegador",
         "movil"
       ]
+    },
+    {
+      "id": "E-26",
+      "capacidad": "CAP-1",
+      "titulo": "Consultar los huéspedes alojados ahora en toda la cadena",
+      "dado": "Hay estancias confirmadas actuales, además de reservas futuras, pasadas y canceladas en distintos hoteles.",
+      "cuando": "Dirección, Recepción o Consulta abre Huéspedes alojados.",
+      "entonces": "Ve solo las estancias confirmadas activas hoy en todos los hoteles, con huésped, hotel, habitación y fechas; las reservas futuras, pasadas y canceladas no aparecen.",
+      "tipo": "interfaz",
+      "datos": "base",
+      "perfil": "consulta",
+      "prueba": "tests-e2e/test_huespedes.py::test_lista_huespedes_alojados_de_toda_la_cadena",
+      "vistas": [
+        "navegador",
+        "movil"
+      ]
     }
   ],
   "cobertura": {
@@ -396,20 +412,21 @@
       "fuera": []
     }
   },
-  "sello": "sha256:4ae3ec1afa2837a7ccfd0ec2",
+  "sello": "sha256:93c5fd229da52aac92af090b",
   "aprobada": {
     "por": "admin@wai.com",
-    "cuando": "2026-11-27T18:06:58+00:00",
+    "cuando": "2026-11-30T20:07:48+00:00",
     "via": "panel",
     "cita": "",
-    "sello": "sha256:4ae3ec1afa2837a7ccfd0ec2",
+    "sello": "sha256:93c5fd229da52aac92af090b",
     "ficheros_de_prueba": {
       "tests-e2e/test_accesos.py": "9ce2e102af6989bfb5e114b1411eed1154ce3d89",
+      "tests-e2e/test_huespedes.py": "7c4520fcde3e217d105a4f9c5520f3844ee66c5b",
       "tests-e2e/test_ocupacion.py": "ccd6fe2c8986c2ad6cdb229c4d1e830fd7bda98f",
       "tests-e2e/test_reservas.py": "62609df6689e0d957051a7029c3b325412434dd2",
       "tests-e2e/test_reubicaciones.py": "ba3670908ebe6d1f99af577fefbc21dab7cf114a"
     },
-    "firma": "hmac-sha256:459058973dd05233c5f33e1d9b0222039659e413347f19ec6a1fb80e8e2f8e16",
-    "contenido_blob": "69a4b7c4d033fdc8c431b0a421ba658fe0f26c62"
+    "firma": "hmac-sha256:5db887409bf9ffec17bc14ac7164eb179e1716f4159680d074c01726c1651a50",
+    "contenido_blob": "305462e4fad88e46c4b9077bc6aba2c9d77e609a"
   }
 }

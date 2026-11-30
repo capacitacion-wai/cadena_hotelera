@@ -217,3 +217,28 @@ async def test_reservas_se_filtran_por_periodo_y_canceladas_conservan_auditoria(
     row = next(row for row in cancelled_list.json()["items"] if row["id"] == response.json()["id"])
     assert row["motivo_cancelacion"] == "Prueba de filtro"
     assert row["cancelada_por"] == "direccion@pruebas.wai" and row["cancelada_en"]
+
+
+@pytest.mark.asyncio
+async def test_huespedes_alojados_solo_incluye_estancias_activas_de_toda_la_cadena(client):
+    response = await client.get(
+        "/api/huespedes?limit=100&offset=0",
+        headers=cabeceras("consulta@pruebas.wai"),
+    )
+    assert response.status_code == 200, response.text
+    page = response.json()
+    assert page["total"] > 0
+    assert len(page["items"]) == 100
+    assert page["limit"] == 100 and page["offset"] == 0
+    assert {"huesped", "hotel", "habitacion", "entrada", "salida"} <= page["items"][0].keys()
+    assert any(
+        row["huesped"] == "Amparo Vidal" and row["hotel"] == "Gran Hotel Centro"
+        for row in page["items"]
+    )
+    assert all(row["entrada"] <= fecha(0) < row["salida"] for row in page["items"])
+    last = await client.get(
+        "/api/huespedes?limit=100&offset=100",
+        headers=cabeceras("consulta@pruebas.wai"),
+    )
+    assert last.status_code == 200
+    assert last.json()["total"] == 101 and len(last.json()["items"]) == 1

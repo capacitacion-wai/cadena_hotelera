@@ -64,6 +64,15 @@ class ReservaOut(BaseModel):
     cancelada_en: str | None = None
 
 
+class HuespedAlojadoOut(BaseModel):
+    id: int
+    huesped: str
+    hotel: str
+    habitacion: str
+    entrada: str
+    salida: str
+
+
 class ReservaCrearIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
