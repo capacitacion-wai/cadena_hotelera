@@ -227,5 +227,23 @@
     "que": "Añadir E-26 para comprobar en ordenador y móvil la lista global y que muestre solo estancias activas.",
     "por_que": "Comprueba el nuevo recorrido y que las fechas mantienen el significado de huésped alojado ahora.",
     "por": "agente"
+  },
+  {
+    "id": "9f79b9cc4508",
+    "cuando": "2026-11-30T20:12:19+00:00",
+    "fase": "diseno",
+    "que": "Idiomas de la interfaz cambiados en el panel",
+    "por_que": "",
+    "por": "admin@wai.com",
+    "pendiente_de_aplicar": false,
+    "huella_codigo_al_pedir": "sha256:f89242094e04d789e4605a5f",
+    "aplicado": {
+      "por": "plataforma",
+      "cuando": "2026-11-30T20:18:02+00:00",
+      "ejecucion": "20261130T201640Z",
+      "huella_codigo": "sha256:4e35b560ade36d827a1ce928",
+      "motivo": "verde_con_codigo_nuevo",
+      "firma": "hmac-sha256:69f021224338a16f98b97021db5af86ed05671d009ffe95ed4447f58dc0849e2"
+    }
   }
 ]

@@ -1,10 +1,10 @@
 {
   "por": "admin@wai.com",
-  "cuando": "2026-11-30T20:07:55+00:00",
-  "resultado": "20261130T200617Z",
-  "huella_codigo": "sha256:dc74d2b25f03cb181775b79d",
+  "cuando": "2026-11-30T20:18:28+00:00",
+  "resultado": "20261130T201640Z",
+  "huella_codigo": "sha256:0788a148cdb65c5c240bcc3d",
   "huella_formula": 5,
   "nota": "",
   "pruebas_cambiadas": [],
-  "firma": "hmac-sha256:2a8b1fe586c792a7a51d003f7b23a6609af5a1d83169f3cd05a6815036b8df2b"
+  "firma": "hmac-sha256:50eeac32b3a69f8acde1c16468f2b4de4d41d64d8082a17392c8c7cbe2365a64"
 }
