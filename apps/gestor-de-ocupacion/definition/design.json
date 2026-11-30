@@ -80,15 +80,27 @@
     "navegador",
     "movil"
   ],
-  "interfaz": {
-    "idiomas": [
-      "es"
-    ]
-  },
   "prototipo": {
     "activo": false,
     "hecho": true,
     "cuando": "2026-11-18T17:18:53+00:00"
+  },
+  "sello": "sha256:45ab4957237480884f1a5cfe",
+  "aprobada": {
+    "por": "admin@wai.com",
+    "cuando": "2026-11-30T20:12:20+00:00",
+    "via": "panel",
+    "cita": "editada por la persona",
+    "sello": "sha256:45ab4957237480884f1a5cfe",
+    "firma": "hmac-sha256:b8a97c9372b05180dcba61c306ec5c938c47b83d921998d9c6c07ca413dc2e6e",
+    "contenido_blob": "fad72d2cea7e3c2417ab1bae314c737c753ab6c0"
+  },
+  "interfaz": {
+    "idiomas": [
+      "es",
+      "en",
+      "pt"
+    ]
   },
   "decisiones": [
     {
@@ -115,15 +127,5 @@
       "por_que": "Extiende la pantalla existente para la operación diaria sin añadir una pantalla ni cambiar la navegación.",
       "origen": "persona"
     }
-  ],
-  "sello": "sha256:63ae230991cd6f71f5461c3c",
-  "aprobada": {
-    "por": "admin@wai.com",
-    "cuando": "2026-11-30T20:07:48+00:00",
-    "via": "panel",
-    "cita": "",
-    "sello": "sha256:63ae230991cd6f71f5461c3c",
-    "firma": "hmac-sha256:81d20fefde85e1312613cf42ca9ba579db631afaa6812605d07c40d04c70f735",
-    "contenido_blob": "bd5f7d3ed83018c860459404ffddf8692f02a8da"
-  }
+  ]
 }

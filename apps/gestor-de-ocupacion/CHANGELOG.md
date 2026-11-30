@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+
+Guardada desde WAI tras pasar sus comprobaciones. 11 fichero(s) cambiado(s) desde la v0.5.0. Cambia lo que hace en: diseno.
+
 ## 0.5.0
 
 Guardada desde WAI tras pasar sus comprobaciones. 20 fichero(s) cambiado(s) desde la v0.4.1. Cambia lo que hace en: arquitectura, capacidades, diseno, pruebas.
@@ -13,6 +17,8 @@ Guardada desde WAI tras pasar sus comprobaciones. 3 fichero(s) cambiado(s) desde
 Guardada desde WAI tras pasar sus comprobaciones. 10 fichero(s) cambiado(s) desde la v0.3.0. Cambia lo que hace en: pruebas.
 
 ## Próxima versión
+
+La interfaz está disponible en español, inglés y portugués; el selector permite cambiar de idioma desde el menú.
 
 Se añade una pantalla global de huéspedes alojados que reúne las estancias confirmadas activas de todos los hoteles, con hotel, habitación y fechas; no mezcla reservas futuras, pasadas ni canceladas.
 

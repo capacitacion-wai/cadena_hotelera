@@ -22,6 +22,10 @@ Cada persona entra con su cuenta de WAI. La aplicación reconoce su función y m
 
 ## Cómo realizar las tareas
 
+### Cambiar el idioma
+
+La aplicación está disponible en español, inglés y portugués. En un ordenador, usa los botones de idioma al final del menú lateral. En un teléfono, abre el menú lateral y elige el idioma; dentro de la aplicación móvil de WAI, abre **Más** para encontrar el selector. La pantalla y las fechas se actualizarán al idioma seleccionado.
+
 ### Cargar datos de ejemplo al iniciar
 
 1. Dirección abre **Ocupación** cuando todavía no se han cargado hoteles en la aplicación.
